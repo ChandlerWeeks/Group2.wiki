@@ -1,2 +1,2 @@
 # Meetings:
-1-30-23 (4:00-): getting started, choosing framework, defining user stories (4:30)
+1-30-23 (4:00-): Getting started, Choosing framework, Defining user stories (4:30)
