@@ -1,8 +1,7 @@
 # User Stories: 
 A list of requirements along with user stories associated with said requirements
 
-## Requirement: Users  with  different  roles  (Buyer,  Seller,  Admin)
-## should  be  able  to  login  into  their accounts to be able to perform different actions and logout.
+## Requirement: Users  with  different  roles  (Buyer,  Seller,  Admin) should  be  able  to  login  into  their accounts to be able to perform different actions and logout.
 
 ### Title: User_Login
 ### ID: 0001
@@ -16,8 +15,7 @@ Description: As a seller, I should be able to log in and log out so that I can s
 ### ID: 0003
 Description: As an admin, I should be able to log in and out to moderate users and product
 
-## Requirement: A buyer should be able to search, compare, buy and return different types of products 
-## from different sellers. 
+## Requirement: A buyer should be able to search, compare, buy and return different types of products from different sellers. 
 
 ### Title: Buyer_Search
 ### ID: 0004
@@ -35,7 +33,7 @@ Description: As a buyer, I should be able to purchase items, so that I can recie
 ### ID: 0007
 Description: As a buyer, I should be able to return a purchased item, so that I can get refunded for unwanted product
 
-## Requirements: A seller should be able to add, sell and receive payments for their available products.
+## Requirement: A seller should be able to add, sell and receive payments for their available products.
 
 ### Title: Seller_List
 ### ID: 0008
@@ -49,8 +47,7 @@ Description: As a seller, I should be able to sell the product I list, so that I
 ### ID: 0010
 Description: As a seller, I should be able to receieve the payments for product I sell, in order to profit
 
-## Requirements: An  admin  should  be  able  to  approve/block  new  user  accounts  and  products,  and 
-## oversee different user actions. 
+## Requirement: An  admin  should  be  able  to  approve/block  new  user  accounts  and  products, and oversee different user actions. 
 
 ### Title: Admin_Approve_Accounts
 ### ID: 0011
