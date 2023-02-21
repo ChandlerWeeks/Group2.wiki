@@ -5,4 +5,6 @@
 
 2-16-23 (2:00-3:30 PM): Discussed Models, and made UML Class Diagrams
 
-2-23-23 (3:00 PM - 5:00 PM): Built Use-case diagrams, revised Class Diagrams
+2-20-23 (3:00 PM - 5:00 PM): Built Use-case diagrams, revised Class Diagrams
+
+2-21-23 (2:00PM-3:30PM): Built Sequence Diagrams
