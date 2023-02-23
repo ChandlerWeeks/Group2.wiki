@@ -8,3 +8,5 @@
 2-20-23 (3:00 PM - 5:00 PM): Built Use-case diagrams, revised Class Diagrams
 
 2-21-23 (2:00PM-3:30PM): Built Sequence Diagrams
+
+2-23-23 (12:30PM-2:00PM): Built State and Activity Diagrams
