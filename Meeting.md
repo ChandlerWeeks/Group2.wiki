@@ -10,3 +10,5 @@
 2-21-23 (2:00PM-3:30PM): Built Sequence Diagrams
 
 2-23-23 (12:30PM-2:00PM): Built State and Activity Diagrams
+
+2-27-23 (3:30PM-5:00PM): Built Entity Relation and Data Flow Diagrams. Built task breakdowns for user stories
