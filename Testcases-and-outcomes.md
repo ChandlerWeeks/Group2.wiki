@@ -18,7 +18,15 @@ test logging into and out of users, as well with creation of users so that they 
 * test_logout_success - tests that a user can logout. logs the user in setup in, and then logs them out, and Asserts that they were redirected to "home". Results - True
 
 ### Requirement 2: Administration
+* test_admin_login - tests that an admin can log in. creates an admin, goes to admin panel login view, and logs in as admin. Asserts that the admin is redirected to the admin panel. Results - True
 
+* test_admin_approve_user - tests that an admin can change a user's 'is_approved' attribute from None/False to True. creates an admin and user, logs in as admin, checks user is not approved, then sets is_approved to true and saves to database. Results - True
+
+* test_admin_disapprove_user - tests that an admin can change a user's 'is_approved' attribute from True to False. creates an admin and user, logs in as admin, checks that user is approved, then sets is_approved to false and saves to database. Results - True
+
+* test_approve_merch - tests that an admin can approve a merchandise item. creates admin and merchandise item (merch), asserts that merch exists and is not approved, sets 'is_approved' attribute to True and saves to database. Results - True
+
+* test_view_order_history - logs in as an admin and views the order history page. Asserts that admin is directed to the order history page. Results - True
 ### Requirement 3: Seller
 
 ### Requirement 4: Customer
