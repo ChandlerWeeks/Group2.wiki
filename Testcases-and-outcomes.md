@@ -27,7 +27,17 @@ test logging into and out of users, as well with creation of users so that they 
 * test_approve_merch - tests that an admin can approve a merchandise item. creates admin and merchandise item (merch), asserts that merch exists and is not approved, sets 'is_approved' attribute to True and saves to database. Results - True
 
 * test_view_order_history - logs in as an admin and views the order history page. Asserts that admin is directed to the order history page. Results - True
+
 ### Requirement 3: Seller
+* test_create_listing_view - tests that a seller can post an item. Creates a test item and asserts that it is added to the database. Results - True
+
+* test_view_my_merchandise_with_authenticated_user -  tests that a seller can view their listings. Creates a test item and asserts that the seller can view it on their listings page. Results - True.
+
+* test_view_my_merchandise_with_unauthenticated_user -  tests that users that are unauthenticated cannot view the listings page. Logs out of seller account and asserts that it is redirected upon attempting to view the page. Results - True.
+
+* test_view_my_sales_authenticated_user - tests that a seller can view their sales via the sales page. Asserts that the test message is present. Results - True.
+
+* test_view_my_sales_authenticated_user - tests that users that are unauthenticated cannot view the sales page. Logs out of seller account and asserts that it is rejected upon attempting to view the page. Results - True.
 
 ### Requirement 4: Customer
 
