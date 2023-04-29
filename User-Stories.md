@@ -33,19 +33,20 @@ Description: As an admin, I should be able to log in and out to moderate users a
 ## Requirement: A buyer should be able to search, compare, buy and return different types of products from different sellers.
 
 ### Title: Buyer_Search
-### ID: 0004
+### ID: 0004 ✔️
 Description: As a buyer, I should be able to search for items so that I can shop
 1. Buyer navigates to the search bar
 1. Buyer types an item he is looking for
+1. Similar items to the search input appear
 
 ### Title: Buyer_Compare
-### ID: 0005
+### ID: 0005 ✔️
 Description: As a buyer, I should be able to compare one item to another item, to make informed decisions
 1. Buyer clicks on a product’s page
 1. The user scrolls down, and similar products are displayed
 
 ### Title: Buyer_Buy
-### ID: 0006
+### ID: 0006 ✔️
 Description: As a buyer, I should be able to purchase items, so that I can receive an item I want
 1. Buyer adds an item to their cart
 1. Buyer clicks “Checkout”
@@ -54,7 +55,7 @@ Description: As a buyer, I should be able to purchase items, so that I can recei
 
 
 ### Title: Buyer_Return
-### ID: 0007
+### ID: 0007 ✔️
 Description: As a buyer, I should be able to return a purchased item, so that I can get refunded for unwanted product
 1. Buyer navigates to return page
 1. Buyer inputs return information
