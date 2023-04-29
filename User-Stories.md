@@ -1,6 +1,8 @@
 # User Stories:
 A list of requirements along with user stories associated with said requirements
 
+Acceptance testing performed by explaining the steps associated with fulfilling a user story
+
 ## Requirement: Users  with  different  roles  (Buyer,  Seller,  Admin) should  be  able  to  login  into  their accounts to be able to perform different actions and logout.
 
 ### Title: User_Login
