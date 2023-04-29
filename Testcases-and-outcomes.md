@@ -41,4 +41,12 @@ test logging into and out of users, as well with creation of users so that they 
 
 ### Requirement 4: Customer
 
-* Not yet implemented
+* test_add_to_cart - tests that an item can be added to a user's shopping cart. Logs in the user, adds the item to the cart, and asserts that the item is in the cart. Result - True
+
+* test_view_cart - tests that the user can view the view-cart page. Logs in the user, sends a request to the view-cart page, and asserts that the status code is 200 (OK). Result - True
+
+* test_checkout - tests that the user can checkout assuming they have an item in their cart. Logs in the user, adds an item to the cart, checks if user can successfully reach the checkout page, creates an order object and empties the cart, then checks if the cart is empty, and that the cart item information is stored in the order object. Result - True
+
+* test_edit_account_details - tests that the user can update their account details. Logs in the user, checks if we can access the edit-account page, sends dummy data to the page and checks that the info was submitted successfully
+
+* test_change_address - tests that the user can update their address. Logs in the user, checks if we can access the change-address page, sends dummy data to the page and checks that the info was submitted successfully
